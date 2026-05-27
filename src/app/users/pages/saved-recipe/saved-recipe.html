@@ -1,0 +1,36 @@
+<app-header></app-header>
+<div class="container">
+    <div class="row align-items-center justify-content-center p-5v text-light fw-bolder bg-success fs-1">
+        Your Recipe Collection!
+    </div>
+    @if (savedRecipes?.length > 0) {
+
+    <div class="row my-5">
+
+      @for (item of savedRecipes; track item._id) {
+        <div class="col-lg-3">
+          <div class="p-3">
+            <img class="card-img-top rounded" [src]="item.image" alt="">
+            <div class="card-body d-flex align-items-center justify-content-between">
+              <h5 class="card-title">{{ item.name }}</h5>
+              <button (click)="deleteSavedRecipe(item._id)" class="btn">
+                <i class="fa-solid fa-trash text-danger"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      }
+
+    </div>
+
+  } @else {
+
+    <div class="d-flex flex-column align-items-center justify-content-center my-5">
+      <h1>Your Recipe Collection is Empty!!</h1>
+      <button routerLink="/recipes" class="btn btn-success my-3">
+        Click Here to add More          
+      </button>
+    </div>
+
+  }
+</div>

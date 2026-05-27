@@ -1,0 +1,49 @@
+<div class="container">
+    <div style="height: 100vh; background-image: url('https://t3.ftcdn.net/jpg/05/65/40/60/360_F_565406049_v2PMXxt6aGzJze9ZvGPYzDav7voYoHV8.jpg');  background-repeat: no-repeat; background-size: cover;"
+        class="row d-flex align-items-center">
+        <div class="col-lg-2"></div>
+        <div class="col-lg-4">
+            <form (ngSubmit)="register()" [formGroup]="registerForm" class="shadow border  rounded p-5 mt-5">
+                <div class="mb-5 text-center justify-content-between align-items-center">
+                    <span routerLink="/"><i class="fa-solid fa-house"></i></span>
+                    <h3 class="me-5"><i class="fa-solid fa-graduation-cap"></i>CookPedia</h3>
+                </div>
+                <div class="mb-3">
+                    <input name="username" formControlName="username" class="form-control" type="text"
+                        placeholder="Username">
+                </div>
+                @if(registerForm.get("username")?.errors && registerForm.get("username")?.touched){
+                <div class="mb-3 text-danger fw-bolder">*Invalid Username</div>
+                }
+                <div class="mb-3">
+                    <input name="email" formControlName="email" class="form-control" type="email" placeholder="E Mail">
+                </div>
+                @if(registerForm.get("email")?.errors && registerForm.get("email")?.touched){
+                <div class="mb-3 text-danger fw-bolder">*Invalid Email</div>
+                }
+                <div class="mb-3">
+                    <input name="password" formControlName="password" class="form-control" type="password"
+                        placeholder="Password">
+                </div>
+                @if(registerForm.get("password")?.errors && registerForm.get("password")?.touched){
+                <div class="mb-3 text-danger fw-bolder">*Invalid Password</div>
+                }
+                <div class="d-grid mt-3">
+                    <button type="submit" class="btn btn-success">Register</button>
+                </div>
+               
+            </form>
+        </div>
+        <div class="col-lg-2"></div>
+        <div class="col-lg-4">
+            <h1>Create New Account</h1>
+            <h5>What you will get?</h5>
+            <ul class="mt-5">
+                <li>Different recipes</li>
+                <li>Easy way to make recipes</li>
+                <li>Save your fav recipes</li>
+                <li>Download your recipes</li>
+            </ul>
+        </div>
+    </div>
+</div>

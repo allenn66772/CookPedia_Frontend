@@ -1,0 +1,103 @@
+<app-header />
+
+<div class="container py-5">
+
+    <a routerLink="">Back To Recipe List</a>
+
+    <div class="row">
+
+        <div class="col-md-6 mt-2">
+            <img style="width: 500px; height: 450px;" [src]="recipe.image" alt="">
+
+            <div class="d-flex justify-content-between mt-3" style="max-width: 450px;">
+                <button (click)="addToDownload()" class="btn btn-success">Download Recipe</button>
+                <button (click)="saveRecipe()" class="btn btn-primary">Save The Recipe</button>
+            </div>
+        </div>
+
+
+        <div class="col-md-6 mt-5">
+            <h2 class="text-center mb-5">{{recipe.name}}</h2>
+
+            <div class="row ">
+                <div class="col-md-4">
+                    <h5>Cusine : {{recipe.cuisine}}</h5>
+                </div>
+
+                <div class="col-md-4">   
+                    <h5>Servings :{{recipe.servings}}</h5>
+                </div>
+
+                <div class="col-md-4">
+                    <h5>Mode Of Cooking: {{recipe.difficulty}}</h5>
+                </div>
+            </div>
+
+            <div class="row mt-2">
+
+                <div class="col-md-4">
+                    <img style="width: 100px; height: 100px;"
+                        src="https://img.freepik.com/free-vector/clock-forward-arrow_78370-7263.jpg?semt=ais_hybrid&w=740&q=80"
+                        alt="">
+
+                    <p>Preperation Time</p>
+
+                    <p><span class="text-danger fw-bold">{{recipe.prepTimeMinutes}}</span> Minutes</p>
+                </div>
+
+                <div class="col-md-4 mt-3">
+                    <h5>Cooking Time </h5>
+
+                    <p><span class="text-danger fw-bold">{{recipe.cookTimeMinutes}}</span> Minutes</p>
+
+                </div>
+
+                <div class="col-md-4 text-center">
+                    <img style="width: 100px; height: 100px;"
+                        src="https://i.pinimg.com/236x/57/32/3d/57323de75037fcf96c437844372bcb7d.jpg" alt="">
+
+                    <p>Calorie Per Savings</p>
+
+                    <p><span class="text-danger fw-bold ">{{recipe.caloriesPerServing}}</span></p>
+                </div>
+
+            </div>
+
+            <div class="mt-2">
+
+                <h3>Ingredients Needed</h3>
+                <ol>
+                    @for (item of recipe.ingredients; track $index){
+                    <li>{{item}}</li>
+                    }
+                </ol>
+
+                <h3>Cooking Instruction</h3>
+
+                <ol>
+                    @for (item of recipe.instructions; track $index){
+                    <li>{{item}}</li>
+                    }
+                </ol>
+            </div>
+        </div>
+
+    </div>    
+
+
+    <div class="mt-5">
+        <h2 class="fw-bolder">Related Recipes</h2>
+
+        @for (recipe of relatedRecipes; track recipe._id) {
+        <div class="mb-4" style="cursor:pointer" (click)="navigateToView(recipe._id)">
+
+            <img [src]="recipe.image" style="width: 350px; height: 350px;" alt="">
+
+            <p>{{ recipe.name }}</p>
+        </div>
+        }
+    </div>
+
+
+
+</div>

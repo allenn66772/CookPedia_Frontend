@@ -1,0 +1,99 @@
+<app-header />
+<div class="container">
+    <div class="row bg-success text-center text-light">
+        <h1 class="my-5">Contact Us</h1>
+        <p class="mb-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus provident tempora laborum
+            ullam eos voluptatem iure<br> beatae veniam minima, vitae ipsa illum omnis tempore placeat sapiente quae
+            dolore? Cumque, sit.</p>
+    </div>
+
+    <div class="row my-5">
+        <div class="col-md-1"></div>
+        <div class="col-md-5">
+            <h1>Get in Touch</h1>
+            <p style="text-align: justify;" class="my-3">Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                Dignissimos doloremque saepe illo debitis laboriosam modi id, voluptatibus beatae. Mollitia odio fugiat
+                voluptas quis quo nihil quia enim, excepturi error unde.</p>
+            <div class="row my-3">
+                <div class="col-2">
+                    <div class="bg-success d-flex justify-content-center align-items-center"
+                        style="width: 50px; height: 50px; border-radius: 50%;">
+                        <div class="fa-solid fa-location text-light"></div>
+                    </div>
+                </div>
+                <div class="col-10">
+                    <h3>Address</h3>
+                    <p>NYC 4567,PO Berlin</p>
+                </div>
+            </div>
+            <div class="row my-3">
+                <div class="col-2">
+                    <div class="bg-success d-flex justify-content-center align-items-center"
+                        style="width: 50px; height: 50px; border-radius: 50%;">
+                        <div class="fa-solid fa-envelope text-light"></div>
+                    </div>
+                </div>
+                <div class="col-10">
+                    <h3>Email</h3>
+                    <p>abcgmail.com</p>
+                </div>
+            </div>
+            <div class="row my-3">
+                <div class="col-2">
+                    <div class="bg-success d-flex justify-content-center align-items-center"
+                        style="width: 50px; height: 50px; border-radius: 50%;">
+                        <div class="fa-solid fa-phone text-light"></div>
+                    </div>
+                </div>
+                <div class="col-10">
+                    <h3>Phone</h3>
+                    <p>9495939437</p>
+                </div>
+            </div>
+
+            <hr>
+            <h3>Follow Us</h3>
+            <div class="d-flex mt-4 gap-3">
+                <div class="bg-success d-flex justify-content-center align-items-center"
+                    style="width: 50px; height: 50px; border-radius: 50%;">
+                    <div class="fa-brands fa-facebook text-light"></div>
+                </div>
+                <div class="bg-success d-flex justify-content-center align-items-center"
+                    style="width: 50px; height: 50px; border-radius: 50%;">
+                    <div class="fa-brands fa-instagram text-light"></div>
+                </div>
+                <div class="bg-success d-flex justify-content-center align-items-center"
+                    style="width: 50px; height: 50px; border-radius: 50%;">
+                    <div class="fa-brands fa-twitter text-light"></div>
+                </div>
+                <div class="bg-success d-flex justify-content-center align-items-center"
+                    style="width: 50px; height: 50px; border-radius: 50%;">
+                    <div class="fa-brands fa-youtube text-light"></div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-5 px-md-5 px-4 mt-5 mt-md-0">
+            <form [formGroup]="testimonyForm"  (ngSubmit)="submitTestimony()" class="shadow p-5">
+                <h1 class="mb-4 text-center">Client Testimony</h1>
+                <div class="mb-3">
+                    <input type="text" name="name" formControlName="name" placeholder="Name" class="form-control">
+                </div>
+                <div class="mb-3">
+                    <input type="text" name="email" formControlName="email" placeholder="Email" class="form-control">
+                </div>
+                <div class="mb-3">
+                    <textarea type="text" name="message" formControlName="message" placeholder="Message" class="form-control"></textarea>
+                </div>
+                <p>By submitting ,You are agreeing to the terms and conditions of our website .We may use your details
+                    in our site.</p>
+                <div class="text-end">
+                    <button type="submit" class="btn btn-success">Submit</button>
+                </div>
+            </form>
+        </div>
+        <div class="col-md-1"></div>
+
+    </div>
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62865.541959083406!2d76.30948063038214!3d10.008897992126684!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b080c8e94a07a07%3A0x49921cdfae82660!2sKakkanad%2C%20Kerala!5e0!3m2!1sen!2sin!4v1767078836651!5m2!1sen!2sin" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
